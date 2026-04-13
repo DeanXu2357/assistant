@@ -1,0 +1,5 @@
+discord:
+  token: "your-bot-token"
+ollama:
+  endpoint: "http://localhost:11434"
+  model: "gemma4"
